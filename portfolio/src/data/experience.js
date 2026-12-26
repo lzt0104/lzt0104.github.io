@@ -10,6 +10,10 @@
 
 export const log = [
   // ── 2026 ──
+  { year: 2026, type: '教學', text: '國立斗六家商 115 學年資料處理科「文書處理職種」選手指導' , school: '斗六家商', kind: '指導' },
+  { year: 2026, type: '教學', text: '市立新北高工 115 學年資料處理科「文書處理職種」選手指導' , school: '新北高工', kind: '指導' },
+  { year: 2026, type: '教學', text: '國立臺東高商 115 學年資料處理科「文書處理職種」選手指導' , school: '臺東高商', kind: '指導' },
+  { year: 2026, type: '教學', text: '市立臺中家商 115 學年資料處理科「文書處理職種」選手指導' , school: '臺中家商', kind: '指導' },
   { year: 2026, type: '教學', text: '教育部偏鄉數位培力計畫南投縣名間鄉新民數位機會中心課程講師' },
   { year: 2026, type: '工作', text: '火心壬新創股份有限公司 實習生（程式開發與專案管理，擔任 EPM）' },
   { year: 2026, type: '研究', text: '通過 115 年國科會大專生研究計畫' },
@@ -123,6 +127,10 @@ export const log = [
 //   featured: true 會做成上方的便利貼
 //   result 為「參賽」的不計入首頁的獎項數
 export const competitions = [
+  // ── 2026 ──
+  { year: '2026', name: '2026大專院校資訊應用服務創新競賽', result: '入圍'},
+  { year: '2026', name: '115資訊月資訊應用技能競賽中區團體組', result:'第一名', featured: true },
+  { year: '2026', name: '115資訊月資訊應用技能競賽全國團體組', result:'第一名', featured: true },
   // ── 2025 ──
   { year: '2025', name: 'Microsoft Office Specialist 全國大賽決賽', result: '全國第三名・取得國手資格', featured: true },
   { year: '2025', name: '雲創盃 AI × ESG 創新實作競賽', result: '全國第三名', work: 'AI 創新企業電力管理系統', featured: true },
