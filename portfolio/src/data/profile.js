@@ -18,7 +18,8 @@ export const profile = {
   education: [
     { from: '2019.09', to: '2022.06', school: '國立草屯商工', dept: '資料處理科', note: '畢業' },
     { from: '2022.09', to: '2024.06', school: '國立高雄科技大學', dept: '智慧商務系', note: '特殊選才' },
-    { from: '2024.09', to: '',        school: '國立雲林科技大學', dept: '資訊管理系（人工智慧技優專班）', note: '技優甄審' },
+    { from: '2024.09', to: '2027.06', school: '國立雲林科技大學', dept: '資訊管理系（人工智慧技優專班）', note: '技優甄審' },
+    { from: '2027.09', to: '',        school: '國立中央大學', dept:'資訊管理研究所',note:'推甄'},
   ],
 
   // 首頁便利貼「最近在忙」，done: true 會打勾
